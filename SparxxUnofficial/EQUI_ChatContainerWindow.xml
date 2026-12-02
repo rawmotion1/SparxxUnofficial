@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<XML ID="EQInterfaceDefinitionLanguage">
+	<Schema xmlns="EverQuestData" xmlns:dt="EverQuestDataTypes" />
+
+	<Ui2DAnimation item="RG_Trans0">
+		<Frames>
+			<Texture>window_pieces01.tga</Texture>
+			<Location>
+				<X>0</X>
+				<Y>0</Y>
+			</Location>
+			<Size>
+				<CX>0</CX>
+				<CY>0</CY>
+			</Size>
+		</Frames>
+	</Ui2DAnimation>
+
+	<FrameTemplate item="RG_DefPageBorder">
+		<TopLeft>RG_Trans0</TopLeft>
+		<Top>RG_Trans0</Top>
+		<TopRight>RG_Trans0</TopRight>
+		<RightTop>RG_Trans0</RightTop>
+		<Right>RG_Trans0</Right>
+		<RightBottom>RG_Trans0</RightBottom>
+		<BottomRight>RG_Trans0</BottomRight>
+		<Bottom>RG_Trans0</Bottom>
+		<BottomLeft>RG_Trans0</BottomLeft>
+		<LeftTop>RG_Trans0</LeftTop>
+		<Left>RG_Trans0</Left>
+		<LeftBottom>RG_Trans0</LeftBottom>
+		<OverlapLeft>0</OverlapLeft>
+		<OverlapTop>0</OverlapTop>
+		<OverlapRight>0</OverlapRight>
+		<OverlapBottom>0</OverlapBottom>
+	</FrameTemplate>
+
+	<FrameTemplate item="RG_DefTabBorder">
+
+		<TopLeft>A_InnerFrameTopLeft</TopLeft>
+		<Top>A_InnerFrameTop</Top>
+		<TopRight>A_InnerFrameTopRight</TopRight>
+		<RightTop>A_InnerFrameRight</RightTop>
+		<Right>A_InnerFrameRight</Right>
+		<RightBottom>A_InnerFrameRight</RightBottom>
+		<BottomRight>A_InnerFrameBottomRight</BottomRight>
+		<Bottom>A_InnerFrameBottom</Bottom>
+		<BottomLeft>A_InnerFrameBottomLeft</BottomLeft>
+		<LeftTop>A_InnerFrameLeft</LeftTop>
+		<Left>A_InnerFrameLeft</Left>
+		<LeftBottom>A_InnerFrameLeft</LeftBottom>
+
+		<OverlapLeft>0</OverlapLeft>
+		<OverlapTop>0</OverlapTop>
+		<OverlapRight>0</OverlapRight>
+		<OverlapBottom>0</OverlapBottom>
+	</FrameTemplate>
+
+	<FrameTemplate item="RG_DefTabBorderTrans">
+
+		<TopLeft>RG_Trans0</TopLeft>
+		<Top>RG_Trans0</Top>
+		<TopRight>RG_Trans0</TopRight>
+		<RightTop>RG_Trans0</RightTop>
+		<Right>RG_Trans0</Right>
+		<RightBottom>RG_Trans0</RightBottom>
+		<BottomRight>RG_Trans0</BottomRight>
+		<Bottom>RG_Trans0</Bottom>
+		<BottomLeft>RG_Trans0</BottomLeft>
+		<LeftTop>RG_Trans0</LeftTop>
+		<Left>RG_Trans0</Left>
+		<LeftBottom>RG_Trans0</LeftBottom>
+
+		<OverlapLeft>0</OverlapLeft>
+		<OverlapTop>0</OverlapTop>
+		<OverlapRight>0</OverlapRight>
+		<OverlapBottom>0</OverlapBottom>
+	</FrameTemplate>
+
+	
+	
+	<WindowDrawTemplate item="RG_CustomWndDef">
+		<Background>wnd_bg_light_rock.tga</Background>
+		<VSBTemplate>
+			<UpButton>
+				<Normal>A_VSBUpNormal</Normal>
+				<Pressed>A_VSBUpPressed</Pressed>
+				<Flyby>A_VSBUpFlyby</Flyby>
+				<Disabled>A_VSBUpDisabled</Disabled>
+				<PressedFlyby>A_VSBUpPressedFlyby</PressedFlyby>
+			</UpButton>
+			<DownButton>
+				<Normal>A_VSBDownNormal</Normal>
+				<Pressed>A_VSBDownPressed</Pressed>
+				<Flyby>A_VSBDownFlyby</Flyby>
+				<Disabled>A_VSBDownDisabled</Disabled>
+				<PressedFlyby>A_VSBDownPressedFlyby</PressedFlyby>
+			</DownButton>
+			<Thumb>
+				<Top>A_VSBThumbTop</Top>
+				<Bottom>A_VSBThumbBottom</Bottom>
+				<Middle>A_VSBThumbMiddle</Middle>
+				<OverlapLeft>0</OverlapLeft>
+				<OverlapTop>0</OverlapTop>
+				<OverlapRight>0</OverlapRight>
+				<OverlapBottom>0</OverlapBottom>
+			</Thumb>
+			<MiddleTextureInfo>scrollbar_gutter.tga</MiddleTextureInfo>
+			<MiddleTint>
+				<Alpha>255</Alpha>
+				<R>128</R>
+				<G>128</G>
+				<B>128</B>
+			</MiddleTint>
+		</VSBTemplate>
+		<HSBTemplate>
+			<UpButton>
+				<Normal>A_HSBLeftNormal</Normal>
+				<Pressed>A_HSBLeftPressed</Pressed>
+				<Flyby>A_HSBLeftFlyby</Flyby>
+				<Disabled>A_HSBLeftDisabled</Disabled>
+				<PressedFlyby>A_HSBLeftPressedFlyby</PressedFlyby>
+			</UpButton>
+			<DownButton>
+				<Normal>A_HSBRightNormal</Normal>
+				<Pressed>A_HSBRightPressed</Pressed>
+				<Flyby>A_HSBRightFlyby</Flyby>
+				<Disabled>A_HSBRightDisabled</Disabled>
+				<PressedFlyby>A_HSBRightPressedFlyby</PressedFlyby>
+			</DownButton>
+			<Thumb>
+				<Right>A_HSBThumbRight</Right>
+				<Left>A_HSBThumbLeft</Left>
+				<Middle>A_HSBThumbMiddle</Middle>
+				<OverlapLeft>0</OverlapLeft>
+				<OverlapTop>0</OverlapTop>
+				<OverlapRight>0</OverlapRight>
+				<OverlapBottom>0</OverlapBottom>
+			</Thumb>
+			<MiddleTextureInfo>scrollbar_Hgutter.tga</MiddleTextureInfo>
+			<MiddleTint>
+				<Alpha>255</Alpha>
+				<R>128</R>
+				<G>128</G>
+				<B>128</B>
+			</MiddleTint>
+		</HSBTemplate>
+		<Border>
+			<TopLeft>RG_Trans0</TopLeft>
+			<Top>RG_Trans0</Top>
+			<TopRight>RG_Trans0</TopRight>
+			<RightTop>RG_Trans0</RightTop>
+			<Right>RG_Trans0</Right>
+			<RightBottom>RG_Trans0</RightBottom>
+			<BottomRight>RG_Trans0</BottomRight>
+			<Bottom>RG_Trans0</Bottom>
+			<BottomLeft>RG_Trans0</BottomLeft>
+			<LeftTop>RG_Trans0</LeftTop>
+			<Left>RG_Trans0</Left>
+			<LeftBottom>RG_Trans0</LeftBottom>
+		</Border>
+			<Right>RG_Trans0</Right>
+			<Left>RG_Trans0</Left>
+			<Middle>RG_Trans0</Middle>
+			<OverlapLeft>0</OverlapLeft>
+			<OverlapTop>0</OverlapTop>
+			<OverlapRight>0</OverlapRight>
+			<OverlapBottom>0</OverlapBottom>
+	</WindowDrawTemplate>
+
+
+	<Page item="CCW_ChatPageTemplate">
+		<ScreenID>CCW_ChatPageTemplate</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<TabText>Chat</TabText>
+		<TabTextColor>
+			<R>100</R>
+			<G>100</G>
+			<B>100</B>
+		</TabTextColor>
+		<TabTextActiveColor>
+			<R>0</R>
+			<G>245</G>
+			<B>0</B>
+		</TabTextActiveColor>
+		<DrawTemplate>RG_CustomWndDef</DrawTemplate>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_Transparent>false</Style_Transparent>
+	</Page>
+
+
+	<TabBox item="CCW_ChatWindows">
+		<ScreenID>CCW_ChatWindows</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<TopAnchorOffset>3</TopAnchorOffset>
+		<LeftAnchorOffset>3</LeftAnchorOffset>
+		<RightAnchorOffset>3</RightAnchorOffset>
+		<BottomAnchorOffset>3</BottomAnchorOffset>
+		<Font>7</Font>
+		<TabBorderTemplate>RG_DefTabBorderTrans</TabBorderTemplate>
+		<PageBorderTemplate>RG_DefPageBorder</PageBorderTemplate>
+	</TabBox>
+
+	<Screen item="ChatContainerWindow">
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>0</X>
+			<Y>769</Y>
+		</Location>
+		<Size>
+			<CX>512</CX>
+			<CY>256</CY>
+		</Size>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<Style_Titlebar>false</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>true</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Style_ClientMovable>true</Style_ClientMovable>
+		<Escapable>false</Escapable>
+		<Pieces>CCW_ChatWindows</Pieces>
+		<Pieces>CCW_ChatPageTemplate</Pieces>
+	</Screen>
+</XML>
